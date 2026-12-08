@@ -1,80 +1,30 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=owaiss21.owaiss21" alt="Profile views" />
-<br clear="all">
+### Hey, I'm Owais 👋
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&height=60&lines=Muhammad+Owais+Mahmood;Machine+Learning+Engineer;Vision+%C2%B7+Speech+%C2%B7+LLMs" alt="Typing SVG" />
+ML engineer in Karachi. I build computer vision, speech and LLM systems that have to work on real hardware: a Jetson in a vehicle, a sub-second latency budget, or a server that isn't allowed to touch the internet.
 
 <sub>Ever since I was young, I wanted to transform unstructured data into actionable business insights to maximize shareholder value.</sub>
 
-</div>
+**Open source:** fixes merged into [OpenCV](https://github.com/opencv/opencv/pull/30761) and [Roboflow supervision](https://github.com/roboflow/supervision/pulls?q=is%3Apr+author%3Aowaiss21+is%3Amerged), more in review at transformers, NeMo Speech, OpenCV and attendee.
 
-### Hey, I'm Owais 👋
-
-I'm an ML engineer who builds things that have to work outside a notebook: on a Jetson bolted into a vehicle, inside a sub-second latency budget, or on a server that isn't allowed to touch the internet. Most of my work sits where computer vision, speech and LLMs overlap.
-
-Lately that's been real-time road-safety perception on edge devices, a multilingual interview avatar that runs fully on-prem and still answers in under half a second, and reducing demographic bias in face recognition. Training is the fun part, but I care just as much about profiling, quantizing and convincing a model to run fast on hardware that never asked for it.
-
-### Featured Projects
-
-| Project | What it does |
-| --- | --- |
-| [**labelagent-studio**](https://github.com/owaiss21/labelagent-studio) | Label a folder of images from one sentence: an agent plans the classes, auto-labels, has a vision-language model check every box and trains a detector. Comes with a desktop labelling app (SAM 2, open-vocab auto-label, YOLO/COCO export) rebuilt in Rust with a reverse-engineering MCP. |
-| [**prompt-injection-monitor**](https://github.com/owaiss21/prompt-injection-monitor) | How often can someone hijack a self-hosted meeting agent just by saying instructions out loud? A layered local monitor takes attack success from 25/50 to 1/50. |
-| [**vyral.ai**](https://github.com/owaiss21/vyral.ai) | Turns long-form video into short clips. Whisper transcribes, one LLM cleans up the captions, another picks the moments worth keeping, and FFmpeg cuts and subtitles them. |
-| [**voicecall-agent**](https://github.com/owaiss21/voicecall-agent) | A phone agent that registers new patients over a real call and saves a validated record. FastAPI + Vapi, one shared service layer for voice and REST, 91 tests. |
-| [**clef-retail-review**](https://github.com/owaiss21/clef-retail-review) | Asks an open vision-language decision model what's happening in store CCTV and *when*, with a per-second timeline and a view of what drove each flag. Zero training, just questions. |
-| [**jev-xray**](https://github.com/owaiss21/jev-xray) | An X-ray for decision models: which words mattered, the smallest edit that flips the answer, and swap tests that check whether it cares about things it shouldn't (like a candidate's name). |
-
-### Open Source
-
-Small fixes to libraries I use every day, mostly bugs I ran into myself.
+<details>
+<summary>See all PRs</summary>
 
 **Merged**
-- [opencv/opencv #30761](https://github.com/opencv/opencv/pull/30761) — `IMREAD_REDUCED_*` no longer crashes on images smaller than the scale factor
-- [roboflow/supervision #3161](https://github.com/roboflow/supervision/pull/3161) — `VideoSink` now raises on a frame size mismatch instead of silently dropping frames
-- [roboflow/supervision #3069](https://github.com/roboflow/supervision/pull/3069) — Pascal VOC class ids follow sorted names, so they no longer depend on file order
-- [roboflow/supervision #2954](https://github.com/roboflow/supervision/pull/2954) — normalized confusion matrix plots now normalize by true class
+- [opencv/opencv #30761](https://github.com/opencv/opencv/pull/30761): `IMREAD_REDUCED_*` no longer crashes on images smaller than the scale factor
+- [roboflow/supervision #3161](https://github.com/roboflow/supervision/pull/3161): `VideoSink` raises on a frame size mismatch instead of silently dropping frames
+- [roboflow/supervision #3069](https://github.com/roboflow/supervision/pull/3069): Pascal VOC class ids follow sorted names, not file order
+- [roboflow/supervision #2954](https://github.com/roboflow/supervision/pull/2954): normalized confusion matrix plots normalize by true class
 
 **In review**
-- [opencv/opencv #31006](https://github.com/opencv/opencv/pull/31006) — FFmpeg seeking back to the start of MPEG-TS files with B-frames
-- [huggingface/transformers #50686](https://github.com/huggingface/transformers/pull/50686) — Whisper token timestamps changing with batch size
-- [NVIDIA-NeMo/Speech #16839](https://github.com/NVIDIA-NeMo/Speech/pull/16839) — relative audio paths when transcribing from a manifest
-- [attendee-labs/attendee #1095](https://github.com/attendee-labs/attendee/pull/1095) — setting the Google Meet caption language without clicking through settings
+- [opencv/opencv #31006](https://github.com/opencv/opencv/pull/31006): FFmpeg seeking back to the start of MPEG-TS files with B-frames
+- [huggingface/transformers #50686](https://github.com/huggingface/transformers/pull/50686): Whisper token timestamps changing with batch size
+- [NVIDIA-NeMo/Speech #16839](https://github.com/NVIDIA-NeMo/Speech/pull/16839): relative audio paths when transcribing from a manifest
+- [attendee-labs/attendee #1095](https://github.com/attendee-labs/attendee/pull/1095): setting the Google Meet caption language without clicking through settings
 
-### Research
+</details>
 
-**ALEF: An Enhanced Approach to Arabic-English Bilingual Translation**
-An mBART-based translation framework refined with LLM post-processing, reaching 38.97 BLEU and beating Google Translate on the benchmark used. Published at ICMLT 2025, indexed in IEEE Xplore.
+**Research:** [ALEF](https://doi.org/10.1109/ICMLT65785.2025.11193298), Arabic-English translation with mBART + LLM refinement, 38.97 BLEU (ICMLT 2025, IEEE Xplore)
 
-[Read the paper](https://doi.org/10.1109/ICMLT65785.2025.11193298) · [Google Scholar](https://scholar.google.com/citations?hl=en&view_op=list_works&user=OIOW-NkAAAAJ)
-
-### Education
-
-**BS Software Engineering, DHA Suffa University** — University Gold Medal, which I mention as casually as possible.
-
-### Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,fastapi,docker,git,linux,bash,cpp" />
-
-</div>
-
-<div align="center">
-<sub>Python &nbsp;&middot;&nbsp; PyTorch &nbsp;&middot;&nbsp; TensorFlow &nbsp;&middot;&nbsp; OpenCV &nbsp;&middot;&nbsp; TensorRT &nbsp;&middot;&nbsp; ONNX &nbsp;&middot;&nbsp; HuggingFace &nbsp;&middot;&nbsp; LangChain &nbsp;&middot;&nbsp; vLLM &nbsp;&middot;&nbsp; FastAPI &nbsp;&middot;&nbsp; Docker</sub>
-</div>
-
-### Connect
-
-<div align="center">
-
-<a href="mailto:owais.mahmood21@gmail.com"><img src="https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white" /></a>
 <a href="https://linkedin.com/in/owaiss21"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
 <a href="https://scholar.google.com/citations?hl=en&view_op=list_works&user=OIOW-NkAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" /></a>
-
-</div>
-
-<div align="center">
-<sub>Karachi, Pakistan</sub>
-</div>
+<a href="mailto:owais.mahmood21@gmail.com"><img src="https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white" /></a>
