@@ -19,6 +19,8 @@ Lately that's been real-time road-safety perception on edge devices, a multiling
 
 | Project | What it does |
 | --- | --- |
+| [**labelagent-studio**](https://github.com/owaiss21/labelagent-studio) | Label a folder of images from one sentence: an agent plans the classes, auto-labels, has a vision-language model check every box and trains a detector. Comes with a desktop labelling app (SAM 2, open-vocab auto-label, YOLO/COCO export) rebuilt in Rust with a reverse-engineering MCP. |
+| [**prompt-injection-monitor**](https://github.com/owaiss21/prompt-injection-monitor) | How often can someone hijack a self-hosted meeting agent just by saying instructions out loud? A layered local monitor takes attack success from 25/50 to 1/50. |
 | [**vyral.ai**](https://github.com/owaiss21/vyral.ai) | Turns long-form video into short clips. Whisper transcribes, one LLM cleans up the captions, another picks the moments worth keeping, and FFmpeg cuts and subtitles them. |
 | [**voicecall-agent**](https://github.com/owaiss21/voicecall-agent) | A phone agent that registers new patients over a real call and saves a validated record. FastAPI + Vapi, one shared service layer for voice and REST, 91 tests. |
 | [**clef-retail-review**](https://github.com/owaiss21/clef-retail-review) | Asks an open vision-language decision model what's happening in store CCTV and *when*, with a per-second timeline and a view of what drove each flag. Zero training, just questions. |
