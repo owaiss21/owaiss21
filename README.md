@@ -17,14 +17,14 @@ Lately that's been real-time road-safety perception on edge devices, a multiling
 
 ### Featured Projects
 
-| | Project | What it does | Built with |
-| --- | --- | --- | --- |
-| 🏷️ | [**labelagent-studio**](https://github.com/owaiss21/labelagent-studio) | One sentence in, labelled dataset and trained detector out. **200 raw images → YOLO detector in ~4.5 min** on one GPU. The desktop app is **34 MB vs 445 MB** for the tool it replaces, with ~35% less RAM. | SAM 2, YOLO, VLM, ONNX Runtime, Rust |
-| 🛡️ | [**prompt-injection-monitor**](https://github.com/owaiss21/prompt-injection-monitor) | Can someone hijack an AI agent just by saying instructions out loud in a meeting? Yes, half the time. A layered local monitor cuts attack success **from 25/50 to 1/50**. | vLLM, local LLM judge, classifiers |
-| 🛒 | [**clef-retail-review**](https://github.com/owaiss21/clef-retail-review) | Watches store CCTV and says *what* happened and *when*, with no training at all. On a real theft clip the flag stays at 2% until the theft starts, then climbs to 59%. | Vision-language model, video |
-| 🔍 | [**jev-xray**](https://github.com/owaiss21/jev-xray) | An X-ray for decision models. It caught a model ignoring a 14-day refund cutoff (still offering credit at day 40), and showed that swapping a candidate's name moves a hiring decision by under 4 points. | Explainability, counterfactuals |
-| 📞 | [**voicecall-agent**](https://github.com/owaiss21/voicecall-agent) | Call a real phone number, talk normally, and a validated patient record lands in the database. One service layer for voice and REST, 91 tests. | Vapi, FastAPI, SQLAlchemy |
-| 🎬 | [**vyral.ai**](https://github.com/owaiss21/vyral.ai) | Turns long-form video into short clips: Whisper transcribes, one LLM fixes the captions, another picks the moments worth keeping, FFmpeg cuts them. | Whisper, GPT-4o, FFmpeg |
+| Project | What it does |
+| --- | --- |
+| [**labelagent-studio**](https://github.com/owaiss21/labelagent-studio) | One sentence in, labelled dataset and trained detector out. **200 raw images → YOLO detector in ~4.5 min** on one GPU. The desktop app is **34 MB vs 445 MB** for the tool it replaces, with ~35% less RAM.<br><sub>SAM 2, YOLO, VLM, ONNX Runtime, Rust</sub> |
+| [**prompt-injection-monitor**](https://github.com/owaiss21/prompt-injection-monitor) | Can someone hijack an AI agent just by saying instructions out loud in a meeting? Yes, half the time. A layered local monitor cuts attack success **from 25/50 to 1/50**.<br><sub>vLLM, local LLM judge, classifiers</sub> |
+| [**clef-retail-review**](https://github.com/owaiss21/clef-retail-review) | Watches store CCTV and says *what* happened and *when*, with no training at all. On a real theft clip the flag stays at 2% until the theft starts, then climbs to 59%.<br><sub>Vision-language model, video</sub> |
+| [**jev-xray**](https://github.com/owaiss21/jev-xray) | An X-ray for decision models. It caught a model ignoring a 14-day refund cutoff (still offering credit at day 40), and showed that swapping a candidate's name moves a hiring decision by under 4 points.<br><sub>Explainability, counterfactuals</sub> |
+| [**voicecall-agent**](https://github.com/owaiss21/voicecall-agent) | Call a real phone number, talk normally, and a validated patient record lands in the database. One service layer for voice and REST, 91 tests.<br><sub>Vapi, FastAPI, SQLAlchemy</sub> |
+| [**vyral.ai**](https://github.com/owaiss21/vyral.ai) | Turns long-form video into short clips: Whisper transcribes, one LLM fixes the captions, another picks the moments worth keeping, FFmpeg cuts them.<br><sub>Whisper, GPT-4o, FFmpeg</sub> |
 
 ### Open Source
 
