@@ -32,12 +32,12 @@ Small fixes to libraries I use every day, mostly bugs I ran into myself.
 
 **Merged**
 - [opencv/opencv #30761](https://github.com/opencv/opencv/pull/30761) — `IMREAD_REDUCED_*` no longer crashes on images smaller than the scale factor
+- [opencv/opencv #31006](https://github.com/opencv/opencv/pull/31006) — FFmpeg seeking back to the start of MPEG-TS files with B-frames now lands on the right frame (also ported to 5.x in [#31664](https://github.com/opencv/opencv/pull/31664))
 - [roboflow/supervision #3161](https://github.com/roboflow/supervision/pull/3161) — `VideoSink` now raises on a frame size mismatch instead of silently dropping frames
 - [roboflow/supervision #3069](https://github.com/roboflow/supervision/pull/3069) — Pascal VOC class ids follow sorted names, so they no longer depend on file order
 - [roboflow/supervision #2954](https://github.com/roboflow/supervision/pull/2954) — normalized confusion matrix plots now normalize by true class
 
 **In review**
-- [opencv/opencv #31006](https://github.com/opencv/opencv/pull/31006) — FFmpeg seeking back to the start of MPEG-TS files with B-frames
 - [huggingface/transformers #50686](https://github.com/huggingface/transformers/pull/50686) — Whisper token timestamps changing with batch size
 - [NVIDIA-NeMo/Speech #16839](https://github.com/NVIDIA-NeMo/Speech/pull/16839) — relative audio paths when transcribing from a manifest
 - [attendee-labs/attendee #1095](https://github.com/attendee-labs/attendee/pull/1095) — setting the Google Meet caption language without clicking through settings
