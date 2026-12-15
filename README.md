@@ -65,6 +65,16 @@ An mBART-based translation framework refined with LLM post-processing, reaching 
 <sub>Python &nbsp;&middot;&nbsp; PyTorch &nbsp;&middot;&nbsp; TensorFlow &nbsp;&middot;&nbsp; OpenCV &nbsp;&middot;&nbsp; TensorRT &nbsp;&middot;&nbsp; ONNX &nbsp;&middot;&nbsp; HuggingFace &nbsp;&middot;&nbsp; LangChain &nbsp;&middot;&nbsp; vLLM &nbsp;&middot;&nbsp; FastAPI &nbsp;&middot;&nbsp; Docker</sub>
 </div>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/owaiss21/owaiss21/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/owaiss21/owaiss21/output/github-contribution-grid-snake.svg" />
+    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/owaiss21/owaiss21/output/github-contribution-grid-snake.svg" />
+  </picture>
+  <br>
+  <sub>My commits, getting eaten.</sub>
+</div>
+
 ### Connect
 
 <div align="center">
